@@ -1,0 +1,39 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 20px;
+  gap: 20px;
+}
+
+.header {
+  text-align: center;
+}
+
+.status-banner {
+  background: #e8f5e9;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.chat-window {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 15px;
+  overflow-y: auto;
+  border-radius: 8px;
+}
+
+.message-input {
+  display: flex;
+  gap: 10px;
+}
+
+.message-input input {
+  flex: 1;
+  padding: 10px;
+}
+
+.message-input button {
+  padding: 10px 20px;
+}
